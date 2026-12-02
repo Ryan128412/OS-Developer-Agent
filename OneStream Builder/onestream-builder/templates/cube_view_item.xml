@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<OneStreamXF version="__ONESTREAM_VERSION__">
+    <cubeViewsRoot>
+        <cubeViewGroups>
+            <cubeViewGroup name="__GROUP_NAME__" workspace="Default" maintenanceUnit="Default" description="" accessGroup="Everyone" maintenanceGroup="Administrators">
+                <cubeViewItems>
+                    <cubeViewItem name="__CUBEVIEW_NAME__" description="__CUBEVIEW_DESCRIPTION__" isVisibleInProfiles="true" isShortcut="false" shortcutCubeViewName="" isDynamic="false">
+                        <cubeView>
+                            <pageCaption />
+                            <canModifyData>false</canModifyData>
+                            <canCalculate>false</canCalculate>
+                            <canTranslate>false</canTranslate>
+                            <canConsolidate>false</canConsolidate>
+                            <canModifySuppression>true</canModifySuppression>
+                            <includeCellAttachmentStatus>false</includeCellAttachmentStatus>
+                            <useDetailedLogging>false</useDetailedLogging>
+                            <headerFormat>    ShowDimensionImages = False</headerFormat>
+                            <cellFormat>BackgroundColor = White, ExcelBackgroundColor = White, ExcelNumberFormat = [#,##0], FontFamily = Arial, FontSize = 10, NumberFormat = [#,###,0;(#,###,0);-], ReportFontSize = 10</cellFormat>
+                            <allowSparseRowSuppression>false</allowSparseRowSuppression>
+                            <maxNumUnsuppressedRowsPerCubeViewPage>-1</maxNumUnsuppressedRowsPerCubeViewPage>
+                            <maxNumSecondsToProcessCubeView>-1</maxNumSecondsToProcessCubeView>
+                            <formula><![CDATA[]]></formula>
+                            <reportTaskType>NoTask</reportTaskType>
+                            <reportBRName />
+                            <reportPaperKind>Unknown</reportPaperKind>
+                            <reportIsLandscape>false</reportIsLandscape>
+                            <reportMarginLeft>-1</reportMarginLeft>
+                            <reportMarginTop>-1</reportMarginTop>
+                            <reportMarginRight>-1</reportMarginRight>
+                            <reportMarginBottom>-1</reportMarginBottom>
+                            <reportAutoFitNumPagesWide>0</reportAutoFitNumPagesWide>
+                            <reportScaleFactor>1</reportScaleFactor>
+                            <reportAutoFitToPageWidth>true</reportAutoFitToPageWidth>
+                            <excelExportDisplayGridlines>true</excelExportDisplayGridlines>
+                            <reportTitle />
+                            <reportHeaderLeftLabel1 />
+                            <reportHeaderLeftLabel2 />
+                            <reportHeaderLeftLabel3 />
+                            <reportHeaderLeftLabel4 />
+                            <reportHeaderCenterLabel1 />
+                            <reportHeaderCenterLabel2 />
+                            <reportHeaderCenterLabel3 />
+                            <reportHeaderCenterLabel4 />
+                            <reportHeaderRightLabel1 />
+                            <reportHeaderRightLabel2 />
+                            <reportHeaderRightLabel3 />
+                            <reportHeaderRightLabel4 />
+                            <reportFooter />
+                            <reportFooterLeftLabel1 />
+                            <reportFooterLeftLabel2 />
+                            <reportFooterLeftLabel3 />
+                            <reportFooterLeftLabel4 />
+                            <reportFooterCenterLabel1 />
+                            <reportFooterCenterLabel2 />
+                            <reportFooterCenterLabel3 />
+                            <reportFooterCenterLabel4 />
+                            <reportFooterRightLabel1 />
+                            <reportFooterRightLabel2 />
+                            <reportFooterRightLabel3 />
+                            <reportFooterRightLabel4 />
+                            <rowSharingType>NotUsed</rowSharingType>
+                            <cubeViewNameForSharingAllRows />
+                            <cubeViewNameForSharingAllRows2 />
+                            <colSharingType>NotUsed</colSharingType>
+                            <cubeViewNameForSharingAllCols />
+                            <cubeViewNameForSharingAllCols2 />
+                            <cube>
+                                <name>__CUBE__</name>
+                            </cube>
+                            <povMembers>
+                                <entity>
+                                    <name>|!Param_Entities!|</name>
+                                    <memberFilter />
+                                    <topLevelFilterForNextLevelExp />
+                                </entity>
+                                <parent>
+                                    <name />
+                                    <memberFilter />
+                                    <topLevelFilterForNextLevelExp />
+                                </parent>
+                                <consolidation>
+                                    <name>|!Param_Consol!|</name>
+                                    <memberFilter />
+                                    <topLevelFilterForNextLevelExp />
+                                </consolidation>
+                                <scenario>
+                                    <name>Actual</name>
+                                    <memberFilter />
+                                    <topLevelFilterForNextLevelExp />
+                                </scenario>
+                                <time>
+                                    <name>|!Param_Time!|</name>
+                                    <memberFilter />
+                                    <topLevelFilterForNextLevelExp />
+                                </time>
+                                <view>
+                                    <name>Periodic</name>
+                                    <memberFilter />
+                                    <topLevelFilterForNextLevelExp />
+                                </view>
+                                <account>
+                                    <name />
+                                    <memberFilter />
+                                    <topLevelFilterForNextLevelExp />
+                                </account>
+                                <flow>
+                                    <name>Top</name>
+                                    <memberFilter />
+                                    <topLevelFilterForNextLevelExp />
+                                </flow>
+                                <origin>
+                                    <name>Top</name>
+                                    <memberFilter />
+                                    <topLevelFilterForNextLevelExp />
+                                </origin>
+                                <ic>
+                                    <name>Top</name>
+                                    <memberFilter />
+                                    <topLevelFilterForNextLevelExp />
+                                </ic>
+                                <ud1>
+                                    <name />
+                                    <memberFilter />
+                                    <topLevelFilterForNextLevelExp />
+                                </ud1>
+                                <ud2>
+                                    <name />
+                                    <memberFilter />
+                                    <topLevelFilterForNextLevelExp />
+                                </ud2>
+                                <ud3>
+                                    <name />
+                                    <memberFilter />
+                                    <topLevelFilterForNextLevelExp />
+                                </ud3>
+                                <ud4>
+                                    <name />
+                                    <memberFilter />
+                                    <topLevelFilterForNextLevelExp />
+                                </ud4>
+                                <ud5>
+                                    <name>None</name>
+                                    <memberFilter />
+                                    <topLevelFilterForNextLevelExp />
+                                </ud5>
+                                <ud6>
+                                    <name />
+                                    <memberFilter />
+                                    <topLevelFilterForNextLevelExp />
+                                </ud6>
+                                <ud7>
+                                    <name />
+                                    <memberFilter />
+                                    <topLevelFilterForNextLevelExp />
+                                </ud7>
+                                <ud8>
+                                    <name>None</name>
+                                    <memberFilter />
+                                    <topLevelFilterForNextLevelExp />
+                                </ud8>
+                            </povMembers>
+                            <useDefaultColumnHeaders>true</useDefaultColumnHeaders>
+                            <columnHeaders />
+                            <useDefaultRowHeaders>true</useDefaultRowHeaders>
+                            <rowHeaders />
+                            <reportColumnIndexForRowHeaders>-1</reportColumnIndexForRowHeaders>
+                            <reportColumnHeader1Height>-1</reportColumnHeader1Height>
+                            <reportColumnHeader2Height>-1</reportColumnHeader2Height>
+                            <reportColumnHeader3Height>-1</reportColumnHeader3Height>
+                            <reportColumnHeader4Height>-1</reportColumnHeader4Height>
+                            <reportColumnHeader5Height>-1</reportColumnHeader5Height>
+                            <reportColumnHeader6Height>-1</reportColumnHeader6Height>
+                            <rowHeader1Width>-1</rowHeader1Width>
+                            <excelRowHeader1Width>-1</excelRowHeader1Width>
+                            <reportRowHeader1Width>-1</reportRowHeader1Width>
+                            <rowHeader2Width>-1</rowHeader2Width>
+                            <excelRowHeader2Width>-1</excelRowHeader2Width>
+                            <reportRowHeader2Width>-1</reportRowHeader2Width>
+                            <rowHeader3Width>-1</rowHeader3Width>
+                            <excelRowHeader3Width>-1</excelRowHeader3Width>
+                            <reportRowHeader3Width>-1</reportRowHeader3Width>
+                            <rowHeader4Width>-1</rowHeader4Width>
+                            <excelRowHeader4Width>-1</excelRowHeader4Width>
+                            <reportRowHeader4Width>-1</reportRowHeader4Width>
+                            <rowHeader5Width>-1</rowHeader5Width>
+                            <excelRowHeader5Width>-1</excelRowHeader5Width>
+                            <reportRowHeader5Width>-1</reportRowHeader5Width>
+                            <rowHeader6Width>-1</rowHeader6Width>
+                            <excelRowHeader6Width>-1</excelRowHeader6Width>
+                            <reportRowHeader6Width>-1</reportRowHeader6Width>
+                            <culture />
+                            <headerTextTypes entity="2000" parent="2000" consolidation="2000" scenario="2000" time="2000" view="2000" account="2000" flow="2000" origin="2000" ic="2000" ud1="2000" ud2="2000" ud3="2000" ud4="2000" ud5="2000" ud6="2000" ud7="2000" ud8="2000" />
+                            <linkedCubeViewNames />
+                            <linkedDashboardNames />
+                            <includeDefaultNavLinkBoundParameterNames>false</includeDefaultNavLinkBoundParameterNames>
+                            <boundParameterNames cube="" entity="" parent="" consolidation="" scenario="" time="" view="" account="" flow="" origin="" ic="" ud1="" ud2="" ud3="" ud4="" ud5="" ud6="" ud7="" ud8="" />
+                            <columns>
+                                <column name="__COLUMN_NAME__" shareSettingsFromAnotherCubeView="false" cubeViewNameForSharing="" cubeViewColNameForSharing="">
+                                    <width>-1</width>
+                                    <reportWidth>-1</reportWidth>
+                                    <canModifyData>true</canModifyData>
+                                    <colHeaderFormat />
+                                    <cellFormat />
+                                    <cellType>Unknown</cellType>
+                                    <listParameter />
+                                    <linkedCubeViewNames />
+                                    <linkedDashboardNames />
+                                    <memberExpansions>
+                                        <memberExpansion>
+                                            <primaryDimType>Time</primaryDimType>
+                                            <memberFilter>__COLUMN_MEMBER_FILTER__</memberFilter>
+                                            <initialIndentLevel>0</initialIndentLevel>
+                                        </memberExpansion>
+                                    </memberExpansions>
+                                    <suppressZeroCols>false</suppressZeroCols>
+                                    <suppressNoDataCols>false</suppressNoDataCols>
+                                    <suppressInvalidCols>false</suppressInvalidCols>
+                                    <useSuppressionSettingsOnParentCols>true</useSuppressionSettingsOnParentCols>
+                                    <zeroSuppressionThreshold />
+                                    <useToDetermineRowSuppression>true</useToDetermineRowSuppression>
+                                    <allowSparseRowSuppression>TrueValue</allowSparseRowSuppression>
+                                    <rowOverrides />
+                                </column>
+                            </columns>
+                            <rows>
+                                <row name="__ROW_NAME__" shareSettingsFromAnotherCubeView="false" cubeViewNameForSharing="" cubeViewRowNameForSharing="">
+                                    <reportRowHeight>-1</reportRowHeight>
+                                    <canModifyData>true</canModifyData>
+                                    <rowHeaderFormat />
+                                    <cellFormat />
+                                    <cellType>Unknown</cellType>
+                                    <listParameter />
+                                    <enableNavigationLink>false</enableNavigationLink>
+                                    <linkedNavigationItem />
+                                    <linkedCubeViewNames />
+                                    <linkedDashboardNames />
+                                    <memberExpansions>
+                                        <memberExpansion>
+                                            <primaryDimType>Account</primaryDimType>
+                                            <memberFilter>__ROW_MEMBER_FILTER__</memberFilter>
+                                            <initialIndentLevel>0</initialIndentLevel>
+                                        </memberExpansion>
+                                    </memberExpansions>
+                                    <suppressZeroRows>false</suppressZeroRows>
+                                    <suppressNoDataRows>false</suppressNoDataRows>
+                                    <suppressInvalidRows>false</suppressInvalidRows>
+                                    <insertSuppressedMemberType>Unknown</insertSuppressedMemberType>
+                                    <useSuppressionSettingsOnParentRows>true</useSuppressionSettingsOnParentRows>
+                                    <zeroSuppressionThreshold />
+                                    <colOverrides />
+                                </row>
+                            </rows>
+                        </cubeView>
+                    </cubeViewItem>
+                </cubeViewItems>
+            </cubeViewGroup>
+        </cubeViewGroups>
+    </cubeViewsRoot>
+</OneStreamXF>

@@ -1,0 +1,93 @@
+{
+  "onestream_version": "9.3.1.18710",
+  "cube": "MainCube",
+  "account_dimension": "Accounts",
+  "entity_dimension": "Entities",
+  "inherited_account_dim": "RootAccountDim",
+  "inherited_entity_dim": "RootEntityDim",
+  "top_entity": "Total_Entities",
+  "default_currency": "USD",
+  "default_period": "",
+
+  "tolerance": 0.01,
+  "require_balanced_tb": true,
+  "tb_sign_convention": "debit_positive",
+  "flip_sign_account_types": ["Revenue", "Liability", "Equity"],
+
+  "scenario": "Actual",
+  "consolidation": "Top",
+  "pov_time": "|WFTime|",
+  "report_columns": "T#|WFYear|.Months",
+  "tb_amount_view": "YTD",
+  "cube_view_group": "TB_Reports",
+  "reports": [],
+
+  "dashboard": {
+    "screen": "TB",
+    "number_prefix": "01",
+    "maintenance_unit": "TB_Reporting",
+    "dashboard_group": "TB_Reporting",
+    "access_group": "Everyone"
+  },
+
+  "sheets": {
+    "trial_balance": {
+      "sheet": "TrialBalance",
+      "header_row": 1,
+      "columns": {
+        "entity": "Entity",
+        "account": "Account",
+        "description": "Account Description",
+        "period": "Period",
+        "amount": "Amount"
+      }
+    },
+    "account_mapping": {
+      "sheet": "AccountMapping",
+      "header_row": 1,
+      "columns": {
+        "source": "Source Account",
+        "target": "OneStream Account",
+        "target_description": "OneStream Description",
+        "parent": "Parent",
+        "account_type": "Account Type"
+      }
+    },
+    "hierarchy": {
+      "sheet": "AccountHierarchy",
+      "optional": true,
+      "header_row": 1,
+      "columns": {
+        "member": "Member",
+        "description": "Description",
+        "parent": "Parent",
+        "account_type": "Account Type",
+        "weight": "Weight"
+      }
+    },
+    "entity_mapping": {
+      "sheet": "EntityMapping",
+      "optional": true,
+      "header_row": 1,
+      "columns": {
+        "source": "Source Entity",
+        "target": "OneStream Entity",
+        "description": "Description",
+        "parent": "Parent",
+        "currency": "Currency"
+      }
+    },
+    "security": {
+      "sheet": "Security",
+      "optional": true,
+      "header_row": 1,
+      "columns": {
+        "group": "Group",
+        "description": "Description",
+        "users": "Users",
+        "read_entities": "Read Entities",
+        "write_entities": "Write Entities"
+      }
+    }
+  }
+}
